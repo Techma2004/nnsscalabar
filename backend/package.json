@@ -12,7 +12,7 @@
     "build:template": "node build-template.js"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1175.0",
+    "@aws-sdk/client-s3": "^3.1179.0",
     "@vercel/analytics": "^2.0.1",
     "bcryptjs": "^3.0.3",
     "botid": "^1.5.13",
